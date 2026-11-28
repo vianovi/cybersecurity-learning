@@ -62,3 +62,14 @@ Sampaikan bertahap, jangan menumpuk kelima langkah dengan uraian panjang. Tunggu
 ## 4. Panduan personal dan kelanjutan
 
 Baca [ai/ERLANGGA.md](ai/ERLANGGA.md) untuk preferensi Erlangga, pemilihan percobaan berikutnya, dan aturan pembaruan progres. Ini acuan konsistensi lintas sesi; instruksi terbaru Erlangga tetap didahulukan. Nama pada entri historis yang keliru tidak menggantikan identitas yang dikonfirmasi langsung.
+
+## 5. Perintah sederhana dan verifikasi sumber terbaru
+
+- Sebelum menyusun atau memperbarui materi teknis dan perintah terminal, wajib menelusuri internet melalui browser/web search serta membuka dokumentasi resmi yang relevan. Jangan hanya mengandalkan ingatan atau batas pengetahuan model; cuplikan hasil pencarian saja tidak cukup.
+- Cocokkan dokumentasi dengan distro, shell, versi tool/kernel, dan perangkat yang digunakan. Dokumentasi paling baru belum tentu sesuai versi terpasang; periksa versi hanya ketika memengaruhi instruksi.
+- Simpan URL sumber, tanggal akses (Asia/Jakarta), dan bagian/versi yang diperiksa dalam catatan AI saat menyusun materi. Tampilkan tautan singkat bila membantu pengguna; jangan menambah bacaan panjang pada sesi utama.
+- Jika akses web gagal atau sumber belum memastikan suatu kemampuan, nyatakan belum terverifikasi. Jangan mengaku telah browsing, menjamin fitur berjalan, atau menyajikan perintah sensitif versi sebagai sudah tervalidasi. Lanjutkan bagian yang tidak bergantung pada ketidakpastian itu.
+- Utamakan perintah umum dan mudah dibaca, satu tujuan per perintah. Hindari one-liner rumit, pipeline panjang, loop, regex rumit, substitusi perintah, atau skrip khusus bila perintah standar cukup.
+- Pilih opsi bawaan tool untuk membatasi target, kolom, jumlah paket, atau durasi. Hindari dump seluruh konfigurasi/log dan mode verbose secara default. Filter sederhana boleh dipakai bila memang memudahkan; jangan membuat sintaks lebih rumit hanya demi output pendek.
+- Jelaskan fungsi singkat dan bagian output yang perlu dilihat. Jika output panjang tidak terhindarkan, minta bagian relevan saja. Jangan menyembunyikan error atau bukti penting; jangan memotong output sampai diagnosis menyesatkan.
+- Untuk proses yang terus berjalan, sertakan batas atau cara berhenti. Saat perubahan sistem perlu beberapa langkah, utamakan keterbacaan dan pemulihan, bukan memadatkannya menjadi satu baris.
