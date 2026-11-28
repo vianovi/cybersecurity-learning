@@ -85,7 +85,7 @@ ip route get 1.1.1.1
 
 Perintah terakhir hanya meminta keputusan routing lokal, bukan mengirim ping ke alamat itu. Baca `dev` (interface), `src` (alamat sumber), dan `via` bila ada.
 
-Contoh ilustrasi: alamat 192.168.1.20/24 dan gateway 192.168.1.1. Pada subnet /24 ini, 192.168.1.0 adalah alamat jaringan dan 192.168.1.255 broadcast; alamat host umumnya .1–.254. Ini contoh, bukan hasil laptop Silvia.
+Contoh ilustrasi: alamat 192.168.1.20/24 dan gateway 192.168.1.1. Pada subnet /24 ini, 192.168.1.0 adalah alamat jaringan dan 192.168.1.255 broadcast; alamat host umumnya .1–.254. Ini contoh, bukan hasil laptop Erlangga.
 
 **Obrolan:** jika Wi-Fi dan USB aktif bersama, dari mana kamu tahu jalur yang benar-benar dipilih? Nama interface atau urutan ikon jaringan saja belum membuktikannya.
 
@@ -210,7 +210,7 @@ HP bisa tidak membuka keempat port; itu hasil yang sah. Client isolation atau fi
 
 **Tujuan:** membuktikan apa yang benar-benar dapat ditangkap pada setup sendiri.
 
-Linux iwlwifi mendokumentasikan monitor mode dan mencantumkan AX210 sebagai perangkat didukung. **Monitor mode bukan jaminan injection.** Pernyataan sebelumnya bahwa injection AX210 pasti berjalan perlu dikoreksi: belum ada hasil uji pada laptop Silvia. Kernel baru saja tidak membuktikannya.
+Linux iwlwifi mendokumentasikan monitor mode dan mencantumkan AX210 sebagai perangkat didukung. **Monitor mode bukan jaminan injection.** Pernyataan sebelumnya bahwa injection AX210 pasti berjalan perlu dikoreksi: belum ada hasil uji pada laptop Erlangga. Kernel baru saja tidak membuktikannya.
 
 ### 9.1 Cek sebelum mengubah apa pun
 
@@ -300,4 +300,4 @@ Sesudah melihat paket, hubungkan temuan dengan gambaran ini:
 - [NetworkManager: nmcli](https://networkmanager.dev/docs/api/latest/nmcli.html)
 - [Nmap: makna status port](https://nmap.org/book/man-port-scanning-basics.html)
 
-**Batas validasi:** panduan disusun dengan rujukan dokumentasi; perintah jaringan, paket Fedora, capture AX210, dan injection belum diuji pada laptop Silvia. Nama interface, profil, alamat, frekuensi, dan versi wajib mengikuti hasil perangkat aktual.
+**Batas validasi:** panduan disusun dengan rujukan dokumentasi; perintah jaringan, paket Fedora, capture AX210, dan injection belum diuji pada laptop Erlangga. Nama interface, profil, alamat, frekuensi, dan versi wajib mengikuti hasil perangkat aktual.

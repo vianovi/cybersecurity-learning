@@ -6,6 +6,8 @@ Catatan kronologis; entri baru ditambahkan di bawah entri sebelumnya. Gunakan ta
 
 Pisahkan konfirmasi pengguna, hasil tools AI, hipotesis, dan contoh output. Simpan hanya data yang aman untuk repository public.
 
+**Koreksi identitas (29 November 2026):** nama pengguna adalah Erlangga. Nama Silvia pada entri historis di bawah keliru; riwayat dipertahankan sebagai catatan, bukan sumber identitas terkini.
+
 ## 2026-11-03 — Perencanaan awal
 
 **Jenis:** perencanaan dokumentasi, bukan praktik cybersecurity.  
@@ -90,3 +92,12 @@ Belum ada eksperimen baru atau penguasaan yang dikonfirmasi. Langkah berikutnya 
 - Panduan lengkap dipindah ke referensi/NETWORKING.md sebagai bacaan opsional; langkah teknis/pemulihan dipertahankan.
 - Jurnal dipindah ke ai/LEARNING_LOG.md; konteks detail berada di ai/CONTEXT.md. AGENTS tetap di root dan diperbarui rujukannya.
 - Tidak ada praktik atau capaian baru yang dikonfirmasi. Langkah berikutnya tetap membaca IP/interface/rute Fedora.
+
+## 2026-11-29 — Personalisasi pendampingan untuk Erlangga
+
+- **Jenis:** preferensi pengguna dan dokumentasi, bukan praktik networking.
+- **Konfirmasi langsung:** nama Erlangga; format belajar singkat dan pemisahan catatan AI terasa enak dan menarik.
+- **Permintaan:** catatan personal serta aturan konsisten memilih materi, isi, alur, dan progres berikutnya.
+- **Perubahan:** ai/ERLANGGA.md menjadi acuan personal; AGENTS dan konteks aktif memakai identitas yang benar. Nama dalam referensi aktif dikoreksi; entri historis diberi catatan koreksi.
+- **Batas:** preferensi berdasarkan percakapan, bukan diagnosis/sifat tetap. Tidak ada capaian praktik baru.
+- **Berikutnya:** tetap membaca IP/interface/rute Fedora, kemudian menentukan percobaan dari hasil aktual.
