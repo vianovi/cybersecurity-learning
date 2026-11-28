@@ -72,3 +72,13 @@ Silvia meminta pembelajaran yang membuat penasaran: pengantar, tujuan, analogi/t
 Materi lama dalam 00-setup dan 01-fundamentals dihapus dari versi aktif, termasuk kedua README folder. Empat dokumen inti dan AGENTS dipertahankan serta diselaraskan; .gitignore tetap ada. Versi sebelum perubahan tersedia pada commit d4fbb4f98a9178d0f4ea01e99db302fca47a5f19. Entri sebelumnya adalah catatan historis, bukan instruksi melanjutkan modul yang telah dihapus.
 
 Belum ada eksperimen baru atau penguasaan yang dikonfirmasi. Langkah berikutnya adalah satu topik menarik dengan format baru, tanpa langsung membuat kumpulan file.
+
+## 2026-11-28 — Reset fokus ke basic networking
+
+- **Jenis:** diskusi kebutuhan dan dokumentasi, bukan praktik perangkat.
+- **Permintaan:** mengganti materi lama dengan panduan/setup/roadmap networking, kemudian sistem dan layanan web, lalu keamanan website.
+- **Keputusan:** satu modul aktif yang berangkat dari rasa penasaran tentang komunikasi perangkat lain pada router sendiri. Tidak mewajibkan proyek web sebagai percobaan pertama.
+- **Perubahan:** README dan ROADMAP diganti; Modul 01 ditambahkan; PROGRESS diarahkan ke satu latihan awal. AGENTS, .gitignore, dan riwayat log dipertahankan.
+- **Koreksi diskusi:** HP dapat membagikan Wi-Fi router melalui USB jika perangkat mendukungnya; trafik Fedora kemudian ikut melintasi link Wi-Fi HP–router. Capture udara tidak otomatis sama dengan capture internal router; monitor mode juga tidak membuktikan injection bekerja.
+- **Batas:** belum ada uji baru pada Fedora Silvia, belum ada capaian networking yang ditandai selesai.
+- **Berikutnya:** baca interface dan routing lokal, kemudian pilih satu pengamatan kecil.

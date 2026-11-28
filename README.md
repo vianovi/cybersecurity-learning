@@ -1,40 +1,25 @@
-# Cybersecurity Learning
+# Cybersecurity Learning — Basic Networking
 
-Tempat Silvia belajar cara kerja internet dan keamanan lewat hal yang membuat penasaran, contoh nyata, dan percobaan kecil.
+Panduan belajar Silvia: **networking → sistem/Linux dan layanan web → keamanan website**. Networking memberi dasar untuk memahami jalur data; Linux, pemrograman, dan cara kerja web tetap dipelajari saat dibutuhkan. Tidak perlu menguasai seluruh jaringan sebelum menyentuh web.
 
-## Cara belajar
+## Mulai di sini
 
-Satu topik per sesi, dibahas bertahap:
+Buka **[MODUL-01-BASIC-NETWORKING.md](MODUL-01-BASIC-NETWORKING.md)**. Isinya setup Fedora, urutan latihan, cara membaca hasil, dan eksperimen Wi-Fi Intel AX210.
 
-1. **Mau mencari tahu apa?** Mulai dari kejadian atau pertanyaan menarik.
-2. **Tujuannya apa?** Satu kemampuan yang ingin didapat.
-3. **Gambarannya bagaimana?** Analogi atau teori singkat, istilah seperlunya.
-4. **Coba langsung.** Eksperimen kecil; jika memakai terminal, jelaskan perintah dan bantu membaca hasilnya.
-5. **Ngobrol sebentar.** Tanyakan bagian yang sudah jelas dan kaitannya dengan pengalaman sehari-hari.
+Pertanyaan utama: **“Perangkat lain di jaringan rumah sedang berkomunikasi dengan siapa, dan informasi apa yang bisa terlihat dari setiap titik pengamatan?”**
 
-Tidak ada kewajiban membuat draft, rangkuman, laporan, atau ujian hafalan. AI membantu mencatat perkembangan dari percakapan. Teori tetap boleh dipelajari lewat HP; praktik menyusul saat di laptop.
+Satu percobaan per sesi: penasaran → tujuan → teori singkat → praktik → obrolan hasil. Tidak perlu mengisi laporan atau menghafal istilah. AI mencatat perkembangan yang benar-benar terjadi.
 
-## Isi repository
+## Peta repository
 
-- [ROADMAP.md](ROADMAP.md): arah eksplorasi, bukan daftar tugas yang harus dituntaskan sekaligus.
-- [PROGRESS.md](PROGRESS.md): posisi terakhir dan satu langkah berikutnya.
-- [LEARNING_LOG.md](LEARNING_LOG.md): catatan pengalaman yang dirangkum AI.
-- [AGENTS.md](AGENTS.md): pedoman AI serta konteks Silvia.
+- [ROADMAP.md](ROADMAP.md): urutan fase dan tanda siap melanjutkan.
+- [MODUL-01-BASIC-NETWORKING.md](MODUL-01-BASIC-NETWORKING.md): satu modul aktif.
+- [PROGRESS.md](PROGRESS.md): posisi dan satu langkah berikutnya.
+- [LEARNING_LOG.md](LEARNING_LOG.md): riwayat belajar.
+- [AGENTS.md](AGENTS.md): identitas dan pedoman pendamping.
 
-Materi Fase 0–1 lama telah dihapus dari versi aktif atas permintaan pengguna. Belum ada materi pengganti. Jangan membuat folder atau README per topik secara otomatis; simpan materi baru hanya ketika diperlukan dalam sesi.
+## Lingkungan
 
-## Lingkungan dan contoh yang dekat
+Fedora KDE 44 sebagai host, Intel AX210, HP dan router rumah; Kali VM tersedia untuk latihan jaringan virtual. Detail kernel/firmware dan kemampuan capture belum diuji pada laptop Silvia. Model router bukan syarat memulai.
 
-Silvia adalah junior web developer dengan laptop ASUS Vivobook A1404VA, i3-1315U, RAM 16 GB, NVMe, dual boot Windows dan Fedora 44 KDE. Menggunakan Bash/Fish, VS Code, GitHub, Codex CLI, dan Agy CLI.
-
-Docker, cloudflared, Laravel, Node.js, dan PHP sudah terpasang menurut pengguna. Detail versi dan konfigurasi diperiksa saat dibutuhkan; tidak perlu inventaris panjang untuk mulai belajar.
-
-SPMB adalah proyek eksperimen Laravel milik Silvia, berjalan dalam Docker, memakai data dummy, dan bisa diakses melalui Cloudflare Tunnel. Bisa dijadikan contoh pembelajaran; pengujian aktif memerlukan target lab dan batas izin yang jelas.
-
-## Melanjutkan sesi
-
-AI membaca AGENTS, progres, dan catatan terbaru sebelum membantu. GitHub menjadi sumber konteks bersama antara HP dan laptop. Jangan menganggap percakapan aplikasi lain otomatis terbawa.
-
-AI mencatat hanya hasil yang dikonfirmasi atau terlihat, lalu menyinkronkan perubahan yang diminta. Contoh output, uji AI, dan praktik Silvia harus dibedakan. Repository public: jangan menyimpan kredensial atau data sensitif.
-
-Pengujian hanya pada sistem sendiri atau yang memiliki izin eksplisit. Gunakan eksperimen kecil yang hasilnya mudah diamati dan mudah dipulihkan.
+Latihan hanya pada perangkat sendiri/berizin. Capture mentah dan kredensial tetap lokal. Materi lama diganti pada 28 November 2026; riwayat Git dan catatan belajar dipertahankan.

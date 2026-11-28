@@ -1,16 +1,16 @@
 # Progres
 
-[Beranda](README.md) · [Arah eksplorasi](ROADMAP.md) · [Catatan](LEARNING_LOG.md)
+[Beranda](README.md) · [Roadmap](ROADMAP.md) · [Modul aktif](MODUL-01-BASIC-NETWORKING.md)
 
-Diperbarui: 4 November 2026, Asia/Jakarta.
+Diperbarui: 28 November 2026, Asia/Jakarta.
 
-- **Posisi:** menyesuaikan pendekatan belajar; belum memulai eksperimen dengan format baru.
-- **Yang dikonfirmasi:** Silvia pernah membaca sebagian Fase 0, belum masuk Fase 1. Bab tertentu dan praktik belum dikonfirmasi.
-- **Preferensi terbaru:** satu topik menarik, tujuan jelas, analogi singkat, coba langsung, lalu obrolan ringan. Tidak menginginkan tugas draft/rangkuman atau banyak modul.
-- **Materi aktif:** belum ada. Materi lama Fase 0–1 dihapus sesuai permintaan; riwayat tetap tersedia di Git.
-- **Pemahaman/praktik:** belum ada capaian khusus yang terkonfirmasi. Penghapusan dokumen tidak berarti pengalaman membaca pengguna dihapus.
-- **Kendala:** format sebelumnya terasa terlalu padat dan kurang menarik.
-- **Langkah berikutnya:** mulai satu pertanyaan dekat dengan kehidupan sehari-hari, misalnya “Kenapa localhost di HP tidak membuka aplikasi di laptop?” Sampaikan pengantar dan tujuan pendek dahulu; belum perlu membuat file materi.
-- **Batas:** jangan otomatis memulai audit SPMB atau membuat kumpulan modul baru.
+- **Fokus:** basic networking sebelum sistem/layanan web dan keamanan website.
+- **Materi aktif:** Modul 01 — Basic Networking dari Jaringan Rumah.
+- **Minat utama:** informasi apa yang terlihat dari perangkat lain di jaringan sendiri, dan bagaimana posisi pengamat menentukan hasil.
+- **Konteks:** Fedora KDE 44, Intel AX210, HP/router rumah, Kali VM tersedia. USB tethering opsional, bukan pusat pembelajaran.
+- **Hasil aktual:** diskusi tujuan dan penyusunan ulang panduan; belum ada output terminal/capture baru dari Silvia.
+- **Belum terbukti:** kernel/firmware aktual, keberhasilan monitor mode dan injection AX210 pada laptop Silvia.
+- **Langkah berikutnya:** sesi 4 pada modul; jalankan `ip -br address` dan `ip route`, lalu baca interface/IP/gateway bersama AI. Jangan lanjut menumpuk perintah sebelum hasil dibahas.
+- **Gaya:** satu eksperimen menarik per sesi, teori singkat, tanpa tugas laporan atau hafalan. AI mencatat perkembangan.
 
-AI merangkum hasil percakapan ke file ini; Silvia tidak perlu mengisi formulir atau menulis jurnal. Catat hanya perkembangan yang benar-benar terjadi.
+Catatan historis tetap ada di LEARNING_LOG; keberadaan panduan tidak berarti praktik telah selesai.
