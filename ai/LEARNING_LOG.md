@@ -1,6 +1,6 @@
-# Jurnal Belajar
+# Jurnal Pendamping AI — Tidak Wajib Dibaca Pengguna
 
-[README](README.md) · [Roadmap](ROADMAP.md) · [Progres](PROGRESS.md)
+[Beranda](../README.md) · [Konteks AI](CONTEXT.md) · [Progres pengguna](../PROGRESS.md)
 
 Catatan kronologis; entri baru ditambahkan di bawah entri sebelumnya. Gunakan tanggal Asia/Jakarta. Jangan menghapus percobaan gagal; tambahkan koreksi bila kesimpulan berubah.
 
@@ -82,3 +82,11 @@ Belum ada eksperimen baru atau penguasaan yang dikonfirmasi. Langkah berikutnya 
 - **Koreksi diskusi:** HP dapat membagikan Wi-Fi router melalui USB jika perangkat mendukungnya; trafik Fedora kemudian ikut melintasi link Wi-Fi HP–router. Capture udara tidak otomatis sama dengan capture internal router; monitor mode juga tidak membuktikan injection bekerja.
 - **Batas:** belum ada uji baru pada Fedora Silvia, belum ada capaian networking yang ditandai selesai.
 - **Berikutnya:** baca interface dan routing lokal, kemudian pilih satu pengamatan kecil.
+
+## 2026-11-29 — Memisahkan bacaan pengguna dan konteks AI
+
+- Pengguna meminta halaman belajar/progres terpisah dari catatan AI karena teks panjang dan administrasi mengurangi minat membaca.
+- README menjadi pintu masuk singkat; PROGRESS dan ROADMAP diringkas; modul utama menampilkan satu sesi awal.
+- Panduan lengkap dipindah ke referensi/NETWORKING.md sebagai bacaan opsional; langkah teknis/pemulihan dipertahankan.
+- Jurnal dipindah ke ai/LEARNING_LOG.md; konteks detail berada di ai/CONTEXT.md. AGENTS tetap di root dan diperbarui rujukannya.
+- Tidak ada praktik atau capaian baru yang dikonfirmasi. Langkah berikutnya tetap membaca IP/interface/rute Fedora.

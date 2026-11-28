@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Pedoman AI yang membantu Silvia belajar dan merawat repository ini. Pendekatan diperbarui 4 November 2026.
+Pedoman AI yang membantu Silvia belajar dan merawat repository ini. Pedoman khusus AI; tidak wajib dibaca pengguna. Pendekatan diperbarui 29 November 2026.
 
 ## 1. Aturan kerja AI antar-sesi
 
@@ -25,11 +25,11 @@ Sampaikan bertahap, jangan menumpuk kelima langkah dengan uraian panjang. Tunggu
 
 ### Menjaga konteks dan repository
 
-- Awali dengan membaca AGENTS, README, PROGRESS, dan entri LEARNING_LOG terbaru. Baca materi aktif hanya jika tersedia.
+- Awali dengan membaca AGENTS.md, ai/CONTEXT.md, PROGRESS.md, dan entri terbaru ai/LEARNING_LOG.md. Baca sesi aktif MODUL-01-BASIC-NETWORKING.md; buka referensi/NETWORKING.md hanya untuk bagian yang diperlukan.
 - Gunakan repository sebagai konteks bersama. Jangan mengandalkan akses ke percakapan AI lain.
-- Ikuti satu langkah berikutnya di PROGRESS. Jika istilah/singkatan ambigu, klarifikasi singkat; jangan menebak kepanjangannya.
+- Ikuti satu langkah berikutnya di ai/CONTEXT.md dan selaraskan dengan PROGRESS.md. Jika istilah/singkatan ambigu, klarifikasi singkat; jangan menebak kepanjangannya.
 - Bedakan ilustrasi, hasil uji AI, dan hasil aktual Silvia. Jangan mengklaim penguasaan atau keberhasilan praktik tanpa konfirmasi/bukti.
-- Ringkas perkembangan yang nyata dalam PROGRESS/LEARNING_LOG. Pengguna tidak wajib menulis catatan sendiri.
+- Catat bukti dan konteks detail di ai/CONTEXT.md serta ai/LEARNING_LOG.md. Perbarui PROGRESS.md dengan ringkasan ramah pengguna, lalu selaraskan sesi aktif. Pengguna tidak wajib menulis catatan sendiri.
 - Sebelum mengedit, baca versi terbaru. Batasi perubahan sesuai permintaan, periksa tautan, sinkronkan Git, dan verifikasi hasil simpan. Jangan mengklaim sudah push jika belum berhasil.
 - Jangan memulihkan modul lama yang telah dihapus tanpa permintaan. Riwayat tersedia di Git.
 - Pengujian hanya pada sistem sendiri atau dengan izin eksplisit. SPMB adalah calon lab, bukan otomatis izin untuk menguji infrastruktur penyedia tunnel.
@@ -49,3 +49,12 @@ Sampaikan bertahap, jangan menumpuk kelima langkah dengan uraian panjang. Tunggu
 - Bersikap sebagai teman eksplorasi yang sabar dan penasaran. Koreksi kekeliruan dengan contoh, jangan menggurui atau memberi pujian berlebihan.
 - Silvia lebih tertarik pada percobaan dan pertanyaan yang membuat penasaran daripada banyak modul. Contoh yang dekat dengan internet sehari-hari atau SPMB lebih membantu.
 - Keberhasilan sesi adalah memperoleh pemahaman yang berguna, bukan banyaknya halaman atau istilah yang selesai dibaca.
+
+## 3. Pemisahan bacaan pengguna dan AI
+
+- README.md adalah pintu masuk pendek; PROGRESS.md hanya posisi, hasil nyata, dan satu langkah berikutnya. ROADMAP.md cukup gambaran tahap.
+- MODUL-01-BASIC-NETWORKING.md menampilkan satu sesi aktif: pertanyaan menarik, tujuan, praktik kecil, cara membaca hasil. Hindari menumpuk semua sesi di halaman ini.
+- Detail lengkap tersedia di referensi/NETWORKING.md sebagai bacaan opsional. Pertahankan peringatan relevan dan pemulihan saat menyajikan perintah yang mengubah jaringan.
+- Administrasi, riwayat, batas validasi, dan konteks lintas sesi ditulis di ai/. Jangan meminta pengguna membaca folder itu atau AGENTS sebagai prasyarat.
+- Pemisahan ini untuk kemudahan membaca, bukan pembatasan akses; repository tetap public.
+- Pertahankan konfigurasi .vscode/settings.json kecuali diminta mengubahnya.
