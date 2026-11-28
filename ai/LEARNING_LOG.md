@@ -110,3 +110,11 @@ Belum ada eksperimen baru atau penguasaan yang dikonfirmasi. Langkah berikutnya 
 - **Sumber diakses 29 November 2026 (Asia/Jakarta):** https://man7.org/linux/man-pages/man8/ip.8.html (opsi brief, family); https://man7.org/linux/man-pages/man8/ip-route.8.html (default, metric, route get). Manual daring iproute2; versi tool di laptop belum dikonfirmasi.
 - **Validasi:** dokumentasi diperiksa; tidak ada eksekusi perintah pada laptop Erlangga. Tidak ada capaian praktik baru.
 - **Berikutnya:** tetap sesi IP/interface/rute; pengguna dapat mempelajarinya mandiri dan meminta bantuan bila perlu.
+
+## 2026-11-29 — Peta aturan dan sumber tunggal
+
+- **Jenis:** pemeliharaan dokumentasi, bukan capaian belajar.
+- **Permintaan:** setiap revisi harus memperbarui pedoman; AGENTS sebagai aturan inti/peta, rincian terpisah dan dibaca sesuai konteks tanpa duplikasi.
+- **Hasil:** AGENTS diringkas, profil difokuskan, aturan materi/teknis/progres/revisi dipisah. CONTEXT hanya keadaan terkini.
+- **Pemuatan:** kewajiban membaca berdasarkan pemicu ditulis eksplisit; tidak ada pemasangan fitur autoload pada aplikasi.
+- **Berikutnya:** sesi IP/interface/rute tetap aktif; tidak ada hasil praktik baru.
