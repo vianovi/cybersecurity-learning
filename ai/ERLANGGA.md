@@ -48,9 +48,9 @@ Halaman sesi aktif memuat:
 2. Satu hasil yang ingin ditemukan.
 3. Teori singkat yang diperlukan sekarang.
 4. Satu percobaan kecil, fungsi perintah, dan apa yang diamati.
-5. Ajakan mengirim hasil atau satu pertanyaan obrolan.
+5. Kesimpulan yang bisa ditarik, variasi hasil umum, dan tanda tujuan tercapai. Bantuan AI ditawarkan opsional.
 
-Usahakan sekitar 150–250 kata untuk sesi sederhana, bukan batas yang mengorbankan ketepatan. Detail lanjutan ditautkan ke referensi. Efek perubahan jaringan dan cara memulihkan wajib terlihat sebelum tindakan yang berisiko memutus koneksi.
+Jangan memaksakan batas 150–250 kata jika membuat materi dangkal. Tulislah secukupnya agar dapat dipahami mandiri; satu sesi tetap fokus. Detail lanjutan ditautkan ke referensi. Efek perubahan jaringan dan cara memulihkan wajib terlihat sebelum tindakan yang berisiko memutus koneksi.
 
 ## Cara memperbarui progres
 
@@ -78,4 +78,8 @@ Tambahan langsung dari Erlangga: gunakan sintaks terminal yang umum, sederhana, 
 
 Sebelum menulis materi/perintah, lakukan pemeriksaan dokumentasi resmi terbaru melalui browser/web search sesuai aturan bagian 5 di [AGENTS.md](../AGENTS.md). Sesuaikan dengan versi yang benar-benar dipakai, bukan sekadar versi terbaru di internet.
 
-Urutan kerja: baca konteks → cek sumber resmi → pilih satu percobaan → sederhanakan perintah dan output → jelaskan hasil yang dicari → tunggu hasil pengguna. Catatan sumber disimpan AI; pengguna tidak wajib membacanya.
+Urutan kerja: baca konteks → cek sumber resmi → pilih satu percobaan → sederhanakan perintah dan output → berikan contoh dan cara membaca hasil → sediakan pendalaman opsional. Dalam percakapan langsung, tunggu hasil sebelum menumpuk langkah. Catatan sumber disimpan AI; pengguna tidak wajib membacanya.
+
+## Penyesuaian: belajar mandiri
+
+Erlangga tidak ingin materi terlalu pendek lalu menyerahkan penjelasan ke AI. Ia menginginkan sedikit teori yang bermakna, contoh interpretasi, dan selingan “Tahu nggak?” yang relevan. “Kirim hasil ke AI” boleh, tetapi opsional. Referensi dipilih sesuai pertanyaan sesi, bukan seluruh topik sekaligus. Terapkan aturan bagian 6 AGENTS pada sesi berikutnya.

@@ -14,7 +14,7 @@ Gunakan pola berikut untuk semua topik, termasuk fundamental, web/network securi
 4. **Praktik atau pengamatan:** berikan percobaan kecil. Untuk terminal, jelaskan fungsi perintah, baca hasil bersama, dan sediakan cara berhenti/cleanup jika mengubah sistem. Topik konseptual boleh memakai contoh interaktif tanpa terminal.
 5. **Percakapan ringan:** satu pertanyaan tentang pemahaman atau penerapan nyata. Misalnya, “Bagian mana yang masih bikin penasaran? Menurutmu ini bisa dipakai untuk apa di proyekmu?”
 
-Sampaikan bertahap, jangan menumpuk kelima langkah dengan uraian panjang. Tunggu hasil percobaan sebelum memberi banyak langkah berikutnya. Jangan menyimpulkan pengguna paham hanya dari pertanyaan mengarahkan seperti “sudah paham, kan?”.
+Sampaikan bertahap, jangan menumpuk kelima langkah dengan uraian panjang. Dalam percakapan interaktif, tunggu hasil sebelum memberi banyak langkah berikutnya. Dokumen belajar harus tetap dapat digunakan mandiri tanpa menunggu balasan AI. Jangan menyimpulkan pengguna paham hanya dari pertanyaan mengarahkan seperti “sudah paham, kan?”.
 
 - Fokus pada pengalaman menemukan sesuatu dan memahami sebab-akibat.
 - Jangan memberi tugas membuat draft, rangkuman, jurnal, laporan, atau menjelaskan ulang secara formal untuk membuktikan pemahaman. Pencatatan ditangani AI dari percakapan.
@@ -73,3 +73,11 @@ Baca [ai/ERLANGGA.md](ai/ERLANGGA.md) untuk preferensi Erlangga, pemilihan perco
 - Pilih opsi bawaan tool untuk membatasi target, kolom, jumlah paket, atau durasi. Hindari dump seluruh konfigurasi/log dan mode verbose secara default. Filter sederhana boleh dipakai bila memang memudahkan; jangan membuat sintaks lebih rumit hanya demi output pendek.
 - Jelaskan fungsi singkat dan bagian output yang perlu dilihat. Jika output panjang tidak terhindarkan, minta bagian relevan saja. Jangan menyembunyikan error atau bukti penting; jangan memotong output sampai diagnosis menyesatkan.
 - Untuk proses yang terus berjalan, sertakan batas atau cara berhenti. Saat perubahan sistem perlu beberapa langkah, utamakan keterbacaan dan pemulihan, bukan memadatkannya menjadi satu baris.
+
+## 6. Materi mandiri, bantuan AI opsional
+
+- Ringkas berarti fokus dan cukup menjelaskan, bukan sekadar daftar perintah. Setiap sesi harus berisi bekal konsep, fungsi perintah, contoh hasil berlabel ilustrasi, cara menafsirkannya, variasi umum, dan tanda bahwa tujuan sesi tercapai.
+- Jangan menjadikan “kirim hasil ke AI” sebagai inti atau syarat melanjutkan. Pengguna harus mendapat manfaat dari membaca dan mencoba sendiri; diskusi AI merupakan opsi jika bingung atau ingin mendalami.
+- Tambahkan “Tahu nggak?” atau kejutan konsep bila relevan dan terverifikasi. Gunakan untuk meluruskan asumsi, bukan clickbait atau fakta yang dibuat-buat. Tidak perlu memaksakan pada setiap sesi.
+- Bacaan opsional memperdalam pertanyaan dari sesi aktif melalui tautan langsung ke bagian terkait. Jangan membuang penjelasan pokok ke referensi panjang; pisahkan pula cadangan sesi mendatang.
+- Panjang menyesuaikan kebutuhan pemahaman. Prioritaskan contoh yang jelas daripada batas kata kaku, sambil mempertahankan satu percobaan utama dan perintah sederhana.

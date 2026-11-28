@@ -10,7 +10,7 @@ Diperbarui: 29 November 2026, Asia/Jakarta.
 - **Konteks:** Fedora KDE 44, Intel AX210, HP/router rumah, Kali VM tersedia. USB tethering opsional, bukan pusat pembelajaran.
 - **Hasil aktual:** diskusi tujuan dan penyusunan ulang panduan; belum ada output terminal/capture baru dari Erlangga.
 - **Belum terbukti:** kernel/firmware aktual, keberhasilan monitor mode dan injection AX210 pada laptop Erlangga.
-- **Langkah berikutnya:** sesi singkat di MODUL-01-BASIC-NETWORKING.md; jalankan `ip -br address` dan `ip route`, lalu baca interface/IP/gateway bersama AI. Jangan lanjut menumpuk perintah sebelum hasil dibahas.
+- **Langkah berikutnya:** sesi singkat di MODUL-01-BASIC-NETWORKING.md; jalankan `ip -br address` dan `ip route`, lalu identifikasi interface/IP/gateway menggunakan contoh dan penjelasan mandiri di modul. Bantuan AI opsional.
 - **Gaya:** satu eksperimen menarik per sesi, teori singkat, tanpa tugas laporan atau hafalan. AI mencatat perkembangan.
 
 Catatan historis tetap ada di LEARNING_LOG; keberadaan panduan tidak berarti praktik telah selesai.
@@ -30,3 +30,5 @@ Catatan historis tetap ada di LEARNING_LOG; keberadaan panduan tidak berarti pra
 - **Acuan pendampingan:** [ERLANGGA.md](ERLANGGA.md). Pengguna menyukai format satu sesi pendek dan pemisahan bacaan AI.
 - **Alasan langkah berikutnya:** mengenali interface/IP/gateway memberi dasar untuk memilih titik capture sesuai rasa penasaran tentang Wi-Fi rumah.
 - **Status:** personalisasi dokumentasi; tidak ada hasil praktik baru. Pertahankan sesi pertama sampai ada hasil atau arahan baru.
+
+- **Preferensi terbaru:** materi harus cukup menjelaskan tanpa bergantung pada jawaban AI; contoh hasil, interpretasi, dan selingan menarik yang relevan. Referensi opsional langsung menuju pendalaman sesi aktif. Ini revisi materi, bukan bukti praktik selesai.

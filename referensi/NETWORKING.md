@@ -4,7 +4,37 @@ Untuk mencari detail saat diperlukan. Mulai belajar dari [sesi singkat](../MODUL
 
 [Beranda](../README.md) · [Roadmap](../ROADMAP.md) · [Progres](../PROGRESS.md)
 
-Disusun 28 November 2026. Ini panduan beberapa sesi, **bukan perintah untuk dijalankan sekaligus**. Setiap sesi cukup satu percobaan kecil; berhenti untuk membaca hasil bersama AI.
+Disusun 28 November 2026. Ini panduan beberapa sesi, **bukan perintah untuk dijalankan sekaligus**. Setiap sesi cukup satu percobaan kecil. Baca penjelasan hasilnya dahulu; bantuan AI boleh dipakai jika diperlukan.
+
+## Pendalaman sesi pertama
+
+Bagian ini melengkapi [sesi aktif](../MODUL-01-BASIC-NETWORKING.md). Pilih pertanyaan yang membuatmu penasaran; materi sesi utama sudah cukup untuk mulai.
+
+### Kenapa alamat berakhiran /24?
+
+Itu panjang prefix jaringan dalam penulisan CIDR, bukan port. Pada contoh 192.168.1.20/24, jaringan IPv4-nya 192.168.1.0/24; perangkat menilai tujuan dalam subnet itu sebagai jaringan yang terhubung langsung jika rutenya tersedia. Kita belum perlu menghitung subnet lain sekarang.
+
+### Kenapa ada rute selain default?
+
+Rute yang lebih spesifik dapat dipakai untuk jaringan tertentu, misalnya jaringan rumah atau VPN. Default adalah pilihan ketika tidak ada rute lebih spesifik yang cocok dalam proses pemilihan rute. Jadi “default lewat Wi-Fi” tidak berarti setiap tujuan selalu lewat Wi-Fi.
+
+### Kalau metric lebih kecil, pasti menang?
+
+Dalam pemilihan di tabel yang sama, untuk rute dengan prefix yang sama dan kondisi sebanding, metric lebih rendah biasanya lebih disukai. Jangan membandingkan metric tanpa melihat tujuan dan aturan routing. VPN atau policy routing bisa melibatkan tabel lain. Untuk satu tujuan, gunakan contoh route get di sesi utama.
+
+### Kenapa hasilnya belum membuktikan internet normal?
+
+Tabel routing menunjukkan ke mana sistem akan mengarahkan paket. Gateway, koneksi ISP, atau DNS masih bisa bermasalah. Melihat rute adalah langkah memahami jalur, bukan pengujian seluruh koneksi.
+
+### Apakah HP dan laptop selalu lewat jalur sama?
+
+Tidak. Keduanya memiliki interface dan rute sendiri. Jika HP membagikan Wi-Fi router melalui USB dan laptop memakai jalur itu, trafik laptop memang melewati HP lalu Wi-Fi router. Jika laptop memilih jalur lain, ceritanya berbeda. Periksa hasil nyata, jangan menyimpulkan dari ikon koneksi saja.
+
+**Rujukan:** [manual ip](https://man7.org/linux/man-pages/man8/ip.8.html) dan [manual ip-route](https://man7.org/linux/man-pages/man8/ip-route.8.html).
+
+## Referensi untuk sesi mendatang
+
+Bagian di bawah merupakan cadangan setup dan eksperimen lanjutan. Tidak perlu dikerjakan untuk menyelesaikan sesi pertama. Langkah yang mengubah mode Wi-Fi menyertakan pemulihan; baca satu bagian lengkap sebelum mencobanya.
 
 ## 1. Pertanyaan yang ingin dijawab
 

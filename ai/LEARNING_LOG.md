@@ -101,3 +101,12 @@ Belum ada eksperimen baru atau penguasaan yang dikonfirmasi. Langkah berikutnya 
 - **Perubahan:** ai/ERLANGGA.md menjadi acuan personal; AGENTS dan konteks aktif memakai identitas yang benar. Nama dalam referensi aktif dikoreksi; entri historis diberi catatan koreksi.
 - **Batas:** preferensi berdasarkan percakapan, bukan diagnosis/sifat tetap. Tidak ada capaian praktik baru.
 - **Berikutnya:** tetap membaca IP/interface/rute Fedora, kemudian menentukan percobaan dari hasil aktual.
+
+## 2026-11-29 — Materi mandiri dan pendalaman yang relevan
+
+- **Jenis:** revisi dokumentasi atas arahan Erlangga, bukan praktik pengguna.
+- **Permintaan:** penjelasan tidak terlalu pendek; bantuan AI opsional; tambahkan materi inti dan fakta menarik; sesuaikan bacaan opsional.
+- **Perubahan:** sesi pertama berisi konsep, contoh output, interpretasi, variasi, dan tanda tujuan tercapai. Referensi mempunyai pendalaman khusus sesi pertama. Pedoman AI diperbarui.
+- **Sumber diakses 29 November 2026 (Asia/Jakarta):** https://man7.org/linux/man-pages/man8/ip.8.html (opsi brief, family); https://man7.org/linux/man-pages/man8/ip-route.8.html (default, metric, route get). Manual daring iproute2; versi tool di laptop belum dikonfirmasi.
+- **Validasi:** dokumentasi diperiksa; tidak ada eksekusi perintah pada laptop Erlangga. Tidak ada capaian praktik baru.
+- **Berikutnya:** tetap sesi IP/interface/rute; pengguna dapat mempelajarinya mandiri dan meminta bantuan bila perlu.
