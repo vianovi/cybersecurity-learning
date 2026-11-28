@@ -71,3 +71,11 @@ Contoh bentuk PROGRESS, bukan capaian aktual:
 Contoh tersebut hanya boleh menjadi progres nyata jika hasilnya memang sudah dikonfirmasi. Menulis file, memasang tool, atau pengguna mengatakan “oke” bukan bukti menguasai materi. Jangan membuat persentase kemajuan tanpa dasar.
 
 Sebelum menyimpan, cocokkan langkah berikutnya di konteks, progres, dan materi; periksa tautan serta nama. Baca versi terbaru, simpan ke Git sesuai kewenangan, dan laporkan singkat. Pengguna tidak perlu mengurus jurnal sendiri.
+
+## Preferensi terminal dan sumber materi
+
+Tambahan langsung dari Erlangga: gunakan sintaks terminal yang umum, sederhana, dan output terarah. Hindari perintah rumit yang menghasilkan banyak teks untuk hal kecil.
+
+Sebelum menulis materi/perintah, lakukan pemeriksaan dokumentasi resmi terbaru melalui browser/web search sesuai aturan bagian 5 di [AGENTS.md](../AGENTS.md). Sesuaikan dengan versi yang benar-benar dipakai, bukan sekadar versi terbaru di internet.
+
+Urutan kerja: baca konteks → cek sumber resmi → pilih satu percobaan → sederhanakan perintah dan output → jelaskan hasil yang dicari → tunggu hasil pengguna. Catatan sumber disimpan AI; pengguna tidak wajib membacanya.
