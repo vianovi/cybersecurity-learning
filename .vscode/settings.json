@@ -1,0 +1,148 @@
+{
+  // ==============================
+  // 🌈 TAMPILAN
+  // ==============================
+
+  // 🔍 Zoom biar tampilan lebih nyaman dibaca
+  "window.zoomLevel": 1,
+
+  // ✨ Ukuran font editor
+  "editor.fontSize": 15,
+
+  // 💖 Font pilihan yang keliatan clean & modern
+  "editor.fontFamily": "Fira Code, JetBrains Mono, Cascadia Code, monospace",
+
+  // 🎨 Tema VS Code
+  "workbench.colorTheme": "Noctis Azureus",
+
+  // 🗂️ Tema icon biar struktur folder lebih jelas
+  "workbench.iconTheme": "vscode-icons",
+
+
+  // ==============================
+  // ✏️ EDITOR CONFIG
+  // ==============================
+
+  // 📏 Ruler (masih kosong, bisa ditambah nanti)
+  "editor.rulers": [],
+
+  // 🌈 Warnai pasangan bracket biar gampang lihat blok kode
+  "editor.bracketPairColorization.enabled": true,
+
+  // ▫️ Tampilkan whitespace penting tanpa terlalu ramai
+  "editor.renderWhitespace": "boundary",
+
+  // 💾 Kalau mau format otomatis tinggal ubah ke true
+  "editor.formatOnSave": false,
+
+  // 🗺️ Minimap aktif biar ada overview kode
+  "editor.minimap.enabled": true,
+
+
+  // ==============================
+  // 📁 FILE SETTINGS
+  // ==============================
+
+  // 💡 Auto save — kalau mau otomatis, ubah ke "afterDelay"
+  "files.autoSave": "afterDelay",
+
+  // 🚪 Simpan state file meskipun belum di-save manual
+  "files.hotExit": "onExitAndWindowClose",
+
+  // ✂️ Hapus spasi kosong di akhir baris otomatis
+  "files.trimTrailingWhitespace": true,
+
+
+  // ==============================
+  // 💬 DISCORD PRESENCE
+  // ==============================
+
+  // ⏳ Waktu idle untuk Discord Rich Presence
+  "vscord.status.idle.timeout": 200,
+
+
+  // ==============================
+  // 🌿 GIT
+  // ==============================
+
+  // 🔧 Aktifkan integrasi Git
+  "git.enabled": true,
+
+
+  // ==============================
+  // 🐍 PYTHON SETTINGS
+  // ==============================
+
+  // 🐚 Terminal tidak auto-aktif environment
+  "python.terminal.activateEnvironment": false,
+
+  // ✨ Auto import & intellicode biar saran kode lebih pintar
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.useLibraryCodeForTypes": true,
+
+  // ⚡ Percepat indexing untuk Python analyzer
+  "python.analysis.indexing": true,
+
+  // 📚 Tambahan path buat modul lokal
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}",
+    "${workspaceFolder}/Tools"
+  ],
+
+  // 💡 Kalau nanti mau pakai .venv global, hapus komentar di bawah:
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+
+
+  // ==============================
+  // 📘 R LANGUAGE
+  // ==============================
+
+  // ❌ Jangan tampilkan pop-up install LSP R
+  "r.lsp.promptToInstall": false,
+
+
+  // ==============================
+  // 🌐 REMOTE SETTINGS
+  // ==============================
+
+  // ⚙️ Nonaktifkan auto-forward port default
+  "remote.autoForwardPortsFallback": 0,
+
+
+  // ==============================
+  // 🖥️ TERMINAL
+  // ==============================
+
+  // 🔡 Font terminal dengan Nerd Font support
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+
+  // 💻 Profil terminal Linux
+  "terminal.integrated.profiles.linux": {
+    "fish": {
+      "path": "/usr/bin/fish"
+    },
+    "bash": {
+      "path": "/bin/bash"
+    },
+    "CustomTerminal": {
+      // 🧩 Terminal khusus dengan rcfile custom
+      "path": "/bin/bash",
+      "args": ["--rcfile", "/home/silinux/.vscode_bashrc"]
+    }
+  },
+
+  // ⭐ Terminal default yang dipakai
+  "terminal.integrated.defaultProfile.linux": "CustomTerminal",
+
+  "css.validate": false,
+  "less.validate": false,
+  "scss.validate": false,
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "liveServer.settings.multiRootWorkspaceName": "sentinel-admission"
+}
