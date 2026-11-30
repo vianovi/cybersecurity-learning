@@ -8,7 +8,7 @@
 | 2. Linux & layanan web | Bagaimana server bekerja dan menerima koneksi? |
 | 3. Keamanan website | Di mana celahnya, bagaimana menguji dan memperbaikinya? |
 
-Di networking, kita mulai dari **IP dan jalur internet**, lalu **DNS dan port**, **membaca paket**, hingga **mengamati Wi-Fi rumah**.
+Di networking, kita mulai dari **IP dan jalur internet**, lalu **DNS, TCP, TLS/SNI dan HTTP**, **packet capture (tcpdump/Wireshark)**, **routing/traceroute**, **firewall (nftables), DROP/REJECT dan filtering di lab**, hingga **mengamati Wi-Fi rumah**.
 
 Satu percobaan setiap sesi. Tidak ada target hafalan.
 

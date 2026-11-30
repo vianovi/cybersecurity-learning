@@ -17,7 +17,8 @@ Jangan memaksakan jumlah kata. Ringkas berarti fokus, bukan menghapus penjelasan
 - “Tahu nggak?” atau kejutan konsep boleh bila relevan dan terverifikasi; bukan clickbait, tidak perlu selalu ada.
 - Kenalkan istilah/prasyarat saat dibutuhkan. Hindari inventaris panjang, kuis wajib, tugas laporan, dan hafalan.
 - Referensi opsional memperdalam pertanyaan sesi melalui tautan langsung ke bagian terkait. Jangan memindahkan teori wajib ke bacaan panjang.
-- Halaman sesi aktif hanya satu sesi. Jangan membuat banyak modul, folder kosong, atau README per modul tanpa kebutuhan/permintaan.
+- Halaman modul menyimpan ringkasan singkat dan checkpoint aktif; pertahankan materi sebelumnya yang masih diperlukan. Pembahasan mendalam dapat berlangsung melalui sesi percakapan AI sesuai preferensi pengguna. Jangan membuat banyak modul, folder kosong, atau README per modul tanpa kebutuhan/permintaan.
+- Saat mengajar interaktif, jelaskan kepanjangan singkatan baru, fungsi protokol/perintah, dan cara membaca hasil; jangan sekadar investigasi. Dokumentasi repo cukup ringkasan, bukan transkrip.
 - Jika belum di laptop, sediakan pembahasan konseptual yang tetap berguna; status praktik mengikuti aturan progres.
 
 ## Penyajian teknis

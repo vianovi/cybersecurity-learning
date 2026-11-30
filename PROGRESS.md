@@ -2,12 +2,10 @@
 
 [Beranda](README.md)
 
-**Sekarang:** basic networking — siap memulai percobaan pertama.
+**Sekarang:** Basic Networking — diagnosis DNS/TCP dan pengenalan packet capture.
 
-**Sudah:** menentukan tujuan dan menyiapkan panduan. Praktik belum dikonfirmasi.
+**Sudah:** praktik DNS, curl/redirect dan tes TCP; membahas TLS, SNI dan filtering. Penguasaan belum diuji. Praktik IP/interface/gateway sebelumnya belum dikonfirmasi.
 
-**Berikutnya:** cari tahu IP laptop dan jalur internetnya.
+**Berikutnya:** amati TCP handshake dengan tcpdump pada trafik lab sendiri.
 
-👉 [Buka sesi pertama](MODUL-01-BASIC-NETWORKING.md)
-
-Progres ini diperbarui AI dari hasil obrolan/praktikmu; tidak perlu kamu isi.
+👉 [Checkpoint aktif](MODUL-01-BASIC-NETWORKING.md#sesi-2--kenapa-situs-tidak-bisa-diakses-checkpoint-aktif)

@@ -1,13 +1,13 @@
 # AGENTS.md — Peta Kerja AI
 
-Repository belajar pribadi **Erlangga**. File ini wajib dibaca sebelum task; aturan rinci dimuat berdasarkan pemicu di bawah. Diperbarui 29 November 2026.
+Repository belajar pribadi **Erlangga**. File ini wajib dibaca sebelum task; aturan rinci dimuat berdasarkan pemicu di bawah. Diperbarui 30 November 2026.
 
 ## Aturan inti — selalu berlaku
 
 - Ikuti instruksi terbaru Erlangga. Jangan mengandalkan ingatan percakapan atau menganggap file tertaut sudah otomatis dimuat.
 - Setiap revisi pengguna wajib diterapkan pada hasil **dan** pedoman relevan. Perbarui aturan yang ada, jangan terus menambah salinan. Koreksi fakta khusus dicatat sesuai konteks, bukan dijadikan aturan universal.
 - Gunakan satu sumber utama untuk setiap aturan: inti di sini, rincian di file khusus. Jurnal merekam sejarah, bukan aturan aktif.
-- Materi harus bisa dipahami mandiri, cukup menjelaskan, dan berangkat dari rasa penasaran. Bantuan AI opsional; pengguna tidak wajib membaca catatan AI.
+- Materi berangkat dari rasa penasaran; repo menyimpan ringkasan dan checkpoint, pembahasan mendalam dapat dilakukan lewat percakapan AI. Bantuan AI tetap opsional; pengguna tidak wajib membaca catatan AI.
 - Sebelum menyusun materi/perintah teknis, buka dokumentasi resmi terbaru di web dan cocokkan dengan lingkungan pengguna. Jangan mengaku terverifikasi bila belum.
 - Perintah terminal sederhana, umum, output terarah. Jangan mengorbankan bukti error, penjelasan akibat, atau pemulihan.
 - Bedakan diskusi, ilustrasi, uji AI, dan praktik pengguna. Jangan mengarang capaian atau keberhasilan perangkat.

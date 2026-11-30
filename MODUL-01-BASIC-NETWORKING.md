@@ -1,4 +1,6 @@
-# 🔎 Laptopku internetan lewat mana?
+# Modul 01 — Basic Networking
+
+## Sesi 1 — Laptopku internetan lewat mana?
 
 [Beranda](README.md) · [Progres](PROGRESS.md)
 
@@ -62,3 +64,17 @@ Sesi ini cukup ketika kamu bisa menunjuk **alamat laptop, interface, dan gateway
 **Opsional:** kalau ada bagian yang membingungkan, kirim bagian hasil itu ke AI untuk dibahas.
 
 📖 [Masih penasaran tentang /24, metric, atau dua koneksi aktif?](referensi/NETWORKING.md#pendalaman-sesi-pertama)
+
+## Sesi 2 — Kenapa situs tidak bisa diakses? (checkpoint aktif)
+
+- DNS (Domain Name System): nama domain menjadi IP; `dig` untuk melihat jawaban DNS.
+- TCP (Transmission Control Protocol): koneksi andal; SYN → SYN-ACK → ACK. `nc` menguji koneksi port.
+- TLS (Transport Layer Security): enkripsi dan autentikasi server; SNI (Server Name Indication) menyatakan nama host pada ClientHello konvensional.
+- HTTP (Hypertext Transfer Protocol): 301 berarti redirect; `curl` membantu membedakan tahapan koneksi. HTTPS melalui TCP umumnya memakai port 443; HTTP/3 berbeda.
+- Filtering: DNS, IP, port, SNI, HTTP; DPI (Deep Packet Inspection); DROP vs REJECT.
+
+**Temuan praktik:** server awal merespons 301; domain tujuan berhasil resolve, tetapi koneksi TCP 443 timeout. Penyebab belum terbukti; TLS belum terkonfirmasi. Jangan menyimpulkan ISP hanya dari timeout.
+
+**Berikutnya:** packet capture trafik sendiri di lab dengan tcpdump; amati SYN, SYN-ACK, ACK dan retransmisi. Bahas hasil dan singkatan melalui sesi AI. Setelah itu: Wireshark, routing/traceroute, nftables dan pengujian filtering di lab berizin.
+
+Catatan ini adalah ringkasan percakapan, bukan tutorial lengkap atau tanda seluruh materi dikuasai.

@@ -1,13 +1,12 @@
 # Konteks Terkini
 
-Diperbarui 29 November 2026, Asia/Jakarta. Aturan dimuat melalui [AGENTS.md](../AGENTS.md); profil di [ERLANGGA.md](ERLANGGA.md).
+Diperbarui 30 November 2026, Asia/Jakarta. Baca [AGENTS.md](../AGENTS.md).
 
-- **Fokus:** basic networking → sistem/Linux dan layanan web → keamanan website.
-- **Sesi aktif:** [Laptopku internetan lewat mana?](../MODUL-01-BASIC-NETWORKING.md).
-- **Referensi:** [Networking](../referensi/NETWORKING.md), bagian yang terkait sesi.
-- **Lingkungan dilaporkan:** Fedora KDE 44, AX210, HP/router rumah, Kali VM. USB tethering opsional.
-- **Minat saat ini:** data apa yang terlihat dari perangkat lain di jaringan sendiri dan perbedaan posisi pengamat.
-- **Bukti terakhir:** diskusi preferensi dan revisi dokumentasi; belum ada output praktik baru.
-- **Belum terverifikasi:** versi kernel/firmware aktual dan kemampuan monitor/injection pada laptop.
-- **Satu langkah berikutnya:** jalankan `ip -br address` dan `ip route`, lalu identifikasi alamat/interface/gateway memakai contoh di sesi. Ini landasan memilih titik capture.
-- **Status:** jangan menandai praktik selesai karena dokumentasi sudah dibuat. Riwayat di [LEARNING_LOG.md](LEARNING_LOG.md).
+- Fokus: basic networking → Linux/layanan web → keamanan website.
+- Sesi aktif: [diagnosis DNS/TCP](../MODUL-01-BASIC-NETWORKING.md#sesi-2--kenapa-situs-tidak-bisa-diakses-checkpoint-aktif).
+- Lingkungan dilaporkan: Fedora KDE 44, AX210, HP/router rumah, Kali VM; versi aktual belum diperiksa.
+- Bukti: pengguna menjalankan curl (HTTP 301, koneksi awal berhasil), dig (IP ditemukan), nc (TCP 443 timeout); openssl dilaporkan error tanpa detail. Lokasi filtering belum terbukti.
+- Teori dibahas: DNS, TCP handshake, TLS, SNI, HTTP, DPI, DROP/REJECT. Penguasaan belum dikonfirmasi.
+- Posisi sebelumnya: IP/interface/gateway belum dipraktikkan secara terkonfirmasi; kembali bila diperlukan.
+- Langkah berikutnya: satu packet capture TCP pada trafik lab sendiri dengan tcpdump; identifikasi interface dan amati flag. Belum ada capture aktual.
+- Materi mendalam melalui percakapan AI; repo menyimpan ringkasan dan checkpoint. Riwayat: [jurnal](LEARNING_LOG.md).

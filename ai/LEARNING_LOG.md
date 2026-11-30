@@ -118,3 +118,13 @@ Belum ada eksperimen baru atau penguasaan yang dikonfirmasi. Langkah berikutnya 
 - **Hasil:** AGENTS diringkas, profil difokuskan, aturan materi/teknis/progres/revisi dipisah. CONTEXT hanya keadaan terkini.
 - **Pemuatan:** kewajiban membaca berdasarkan pemicu ditulis eksplisit; tidak ada pemasangan fitur autoload pada aplikasi.
 - **Berikutnya:** sesi IP/interface/rute tetap aktif; tidak ada hasil praktik baru.
+
+## 2026-11-30 — Diagnosis koneksi HTTPS melalui percakapan AI
+
+- Praktik pengguna: curl server awal sukses dengan HTTP 301; redirect berikutnya timeout; dig domain tujuan menghasilkan IP; nc port 443 timeout. openssl dilaporkan error tanpa detail.
+- Interpretasi: DNS menghasilkan jawaban, TCP tujuan belum terbentuk pada uji nc; filtering/routing/server masih hipotesis. Tidak ada packet capture aktual.
+- Teori dibahas: DNS, TCP three-way handshake, TLS, SNI, HTTP, DPI, DROP/REJECT. Penguasaan belum diuji.
+- Permintaan: repo ringkas sebagai roadmap/checkpoint, pembahasan mendalam melalui sesi AI, jelaskan kepanjangan singkatan serta fungsi perintah.
+- Berikutnya: capture TCP pada lab sendiri; posisi awal IP/interface/gateway tetap belum terkonfirmasi.
+- Sumber diakses 30 November 2026: https://curl.se/docs/manpage.html (opsi curl), https://www.rfc-editor.org/rfc/rfc9293.html (standar TCP). Manual tcpdump di tcpdump.org tidak dapat dibuka; sintaks praktik berikutnya belum diverifikasi. Tidak ada eksekusi AI pada laptop pengguna.
+- Domain dan alamat IP aktual tidak disimpan karena repo public.

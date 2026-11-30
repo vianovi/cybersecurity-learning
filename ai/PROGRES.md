@@ -23,7 +23,7 @@ Setelah ada perkembangan nyata atau perubahan arah yang diminta:
 - **ai/LEARNING_LOG.md:** tambahkan tanggal lokal, jenis kegiatan (diskusi/praktik pengguna/uji AI/dokumentasi), bukti ringkas, temuan, kendala, dan langkah berikutnya. Jangan menyalin capture atau data sensitif.
 - **ai/CONTEXT.md:** simpan posisi terkini, apa yang sudah terkonfirmasi, yang masih belum pasti, dan tepat satu langkah berikutnya beserta alasan singkat pemilihannya.
 - **PROGRESS.md:** cukup “Sekarang”, “Sudah”, “Berikutnya”, dan tautan sesi. Gunakan bahasa pengguna; tanpa riwayat administrasi atau klaim penguasaan yang belum terbukti.
-- **Halaman sesi aktif:** jika memang siap beralih, ganti isinya dengan percobaan berikutnya dan selaraskan tautan. Simpan ringkasan hasil sesi sebelumnya di jurnal; jangan menumpuk pelajaran di halaman awal.
+- **Halaman sesi aktif:** jika memang siap beralih, perbarui checkpoint aktif dan selaraskan tautan. Pertahankan ringkasan sesi sebelumnya yang relevan; simpan bukti dan riwayat di jurnal, bukan transkrip.
 - **ROADMAP.md:** ubah hanya bila arah/fase berubah, bukan setiap selesai satu perintah.
 
 Contoh bentuk PROGRESS, bukan capaian aktual:
